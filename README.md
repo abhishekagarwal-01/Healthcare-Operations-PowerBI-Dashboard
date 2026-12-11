@@ -93,7 +93,7 @@ Based on the dashboard analysis, the following improvements can be considered:
 
 ### Page 2 – Patient Demographics & Wait Time Analysis
 
-![Patient Demographics & Wait Time Analysis](Patient%20Demographics%20%26%20Wait%20Time%20Analysis.webp)
+![Patient Demographics & Wait Time Analysis](<Patient Demographics & Wait-Time Analysis.png>)
 
 ## Project Files
 
