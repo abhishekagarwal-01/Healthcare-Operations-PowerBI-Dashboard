@@ -88,7 +88,7 @@ Based on the dashboard analysis, the following improvements can be considered:
 
 ### Page 1 – Clinic Operations & Appointment Overview
 
-![Clinic Operations & Appointment Overview](<img width="1245" height="822" alt="Clinic Operations   Appointment Overview" src="https://github.com/user-attachments/assets/df50f58f-c48f-4cee-a32c-c009b4c434ae" />)
+![Clinic Operations & Appointment Overview](Clinic Operations & Appointment Overview.png)
 
 
 ### Page 2 – Patient Demographics & Wait Time Analysis
